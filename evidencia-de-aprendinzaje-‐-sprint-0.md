@@ -8,4 +8,8 @@
 
 ## Intregrantes
 
-julio fernando lepore  https://drive.google.com/drive/folders/1AUxIgGVkABL4FT1eYv1xJp570XSrGLC9?usp=sharing
+julio fernando lepore  
+
+https://drive.google.com/drive/folders/1AUxIgGVkABL4FT1eYv1xJp570XSrGLC9?usp=sharing
+
+---
