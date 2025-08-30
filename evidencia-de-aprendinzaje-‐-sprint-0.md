@@ -15,3 +15,7 @@ https://drive.google.com/drive/folders/1AUxIgGVkABL4FT1eYv1xJp570XSrGLC9?usp=sha
 ---
 Candelaria Jazmín Barjollo
 https://drive.google.com/drive/folders/1MiMYamFMoM6E_n8ngdDuh8xJqYm4TRgQ?usp=sharing
+
+---
+Augusto Andres Raffaeli
+https://drive.google.com/drive/folders/1uMx0FFJDCA3Q5KEeh3OBt-idC1KWsrsL
