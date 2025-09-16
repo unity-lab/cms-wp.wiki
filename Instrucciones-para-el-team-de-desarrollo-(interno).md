@@ -16,3 +16,14 @@ git branch --all
 
 ---
 
+Solucionar Problemas de puertos (en el caso que el 3306 ya este siendo utilizado en otra instancia mysql)
+
+En el panel de control de XAMPP, haz clic en el botón Config en la fila de MySQL.
+
+Selecciona el archivo my.ini para editarlo.
+
+Busca las líneas que dicen port = 3306. Habrá dos de ellas, una en la sección [client] y otra en la sección [mysqld].
+
+Cambiar 3306 por un puerto diferente, como por ejemplo 3307.
+
+---
