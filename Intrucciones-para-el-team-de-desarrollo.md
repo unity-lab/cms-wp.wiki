@@ -10,3 +10,9 @@ git pull --all
 
 ---
 
+ver todas las ramas actualizadas en local/remoto
+
+git branch --all
+
+---
+
